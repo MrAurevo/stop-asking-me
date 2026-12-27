@@ -1,6 +1,6 @@
 # stop-asking-me
 
-> **Now part of [agent-aftercare](https://github.com/Mr-Aurevo-X/agent-aftercare)**, one install with five more skills, as `/aftercare:rules`.
+> **Now part of [agent-aftercare](https://github.com/MrAurevo/agent-aftercare)**, one install with five more skills, as `/aftercare:rules`.
 > Fixes and new features go there: this version is no longer updated.
 
 **"Shall I commit?" Yes. "Shall I commit?" Yes. "Shall I commit?" ...**
@@ -35,7 +35,7 @@ TOPICS                asked   yes  yes,but   no  other
 Needs Python 3.10+. In Claude Code:
 
 ```text
-/plugin marketplace add Mr-Aurevo-X/stop-asking-me
+/plugin marketplace add MrAurevo/stop-asking-me
 /plugin install stop-asking-me@stop-asking-me
 ```
 
