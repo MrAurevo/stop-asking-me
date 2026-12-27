@@ -59,3 +59,10 @@ Looking for rules from your *corrections* instead? See
 [claude-reflect-system](https://github.com/haddock-development/claude-reflect-system).
 
 How it works: [docs/design.md](docs/design.md). Tests: `python tests/test_stop_asking_me.py`. License: MIT.
+
+## Disclaimer
+
+> [!IMPORTANT]
+> **Provided as is, without warranty of any kind.** You use it at your own risk. To the extent permitted by law, the author is not liable for any damage or loss of data.
+>
+> **The only official source is [this repository](https://github.com/MrAurevo/stop-asking-me).** The author is not responsible for copies, modified versions or downloads offered anywhere else.
